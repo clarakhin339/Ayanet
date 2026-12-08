@@ -11,6 +11,8 @@ const navigation = [
   { label: "Contact", href: links.contact },
 ] as const;
 
+const NAV_LINKS_DISABLED = true;
+
 export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [languageOpen, setLanguageOpen] = useState(false);
@@ -63,7 +65,8 @@ export function SiteHeader() {
           {navigation.map((item) => (
             <a
               key={item.label}
-              href={item.href}
+              href={NAV_LINKS_DISABLED ? undefined : item.href}
+              aria-disabled={NAV_LINKS_DISABLED || undefined}
               className="rounded-md text-sm font-medium text-on-dark-muted transition-colors hover:text-accent-strong focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-4 focus-visible:ring-offset-brand-deep"
             >
               {item.label}
@@ -132,8 +135,9 @@ export function SiteHeader() {
             {navigation.map((item) => (
               <a
                 key={item.label}
-                href={item.href}
-                onClick={() => setMobileOpen(false)}
+                href={NAV_LINKS_DISABLED ? undefined : item.href}
+                aria-disabled={NAV_LINKS_DISABLED || undefined}
+                onClick={NAV_LINKS_DISABLED ? undefined : () => setMobileOpen(false)}
                 className="border-b border-white/8 py-4 text-base font-medium text-on-dark transition-colors hover:text-accent-strong"
               >
                 {item.label}
