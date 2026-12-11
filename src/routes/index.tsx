@@ -97,7 +97,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="services" aria-labelledby="services-title" className="px-5 py-16 sm:px-8 sm:py-20 lg:px-10 lg:py-24">
+        <section id="services" aria-labelledby="services-title" className="px-5 pb-16 pt-8 sm:px-8 sm:pb-20 sm:pt-10 lg:px-10 lg:pb-24 lg:pt-12">
           <div className="relative mx-auto max-w-7xl overflow-hidden rounded-3xl bg-brand-navy shadow-card ring-1 ring-white/10 sm:rounded-4xl">
             <ResilientImage
               asset="services"
@@ -121,7 +121,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="home-internet" aria-labelledby="home-plans-title" className="border-y border-foreground/8 bg-brand-surface px-5 py-20 sm:px-8 sm:py-24 lg:px-10 lg:py-28">
+        <section id="home-internet" aria-labelledby="home-plans-title" className="bg-brand-surface px-5 py-20 sm:px-8 sm:py-24 lg:px-10 lg:py-28">
           <div className="mx-auto max-w-7xl">
             <p className="section-eyebrow flex justify-center">Residential</p>
             <h2 id="home-plans-title" className="section-heading text-center">Home Internet Plan</h2>
@@ -145,7 +145,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="coverage" aria-labelledby="coverage-title" className="border-y border-foreground/8 bg-brand-surface px-5 py-20 sm:px-8 sm:py-24 lg:px-10 lg:py-28">
+        <section id="coverage" aria-labelledby="coverage-title" className="bg-brand-surface px-5 py-20 sm:px-8 sm:py-24 lg:px-10 lg:py-28">
           <div className="mx-auto max-w-7xl">
             <p className="section-eyebrow flex justify-center">Service Areas</p>
             <h2 id="coverage-title" className="section-heading mx-auto max-w-3xl text-center">
@@ -191,7 +191,7 @@ function Index() {
           </div>
         </section>
 
-        <section id="package-benefits" aria-labelledby="benefits-title" className="border-y border-foreground/8 bg-brand-surface px-5 py-20 sm:px-8 sm:py-24 lg:px-10 lg:py-28">
+        <section id="package-benefits" aria-labelledby="benefits-title" className="bg-brand-surface px-5 py-20 sm:px-8 sm:py-24 lg:px-10 lg:py-28">
           <div className="mx-auto max-w-7xl">
             <p className="section-eyebrow flex justify-center">Every Plan Includes</p>
             <h2 id="benefits-title" className="section-heading text-center">Included in all our packages</h2>
@@ -235,12 +235,12 @@ function Index() {
             <section aria-labelledby="company-title">
               <h2 id="company-title" className="font-display text-xl font-semibold tracking-[-0.025em] text-on-dark">Company</h2>
               <ResilientImage
-                asset="logo"
+                asset="logoOnDark"
                 alt="AyarNet Internet & Cloud Services"
-                width="1000"
-                height="343"
+                width="2629"
+                height="886"
                 loading="lazy"
-                className="mt-7 h-16 w-auto rounded-xl bg-white/95 object-contain p-2 ring-1 ring-white/10"
+                className="mt-7 h-16 w-auto object-contain"
               />
               <p className="mt-6 max-w-md text-sm leading-6 text-on-dark-muted">
                 Elevate Your Experience with AyarCloud<br />Poduct By AyarNet

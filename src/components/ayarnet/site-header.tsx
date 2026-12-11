@@ -53,11 +53,11 @@ export function SiteHeader() {
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-5 sm:px-8 lg:h-24 lg:px-10">
         <a href={links.home} aria-label="AyarNet home" className="shrink-0 rounded-xl">
           <ResilientImage
-            asset="logo"
+            asset="logoOnDark"
             alt="AyarNet Internet & Cloud Services"
-            width="1000"
-            height="343"
-            className="h-11 w-auto rounded-lg bg-white/95 object-contain px-2.5 py-1.5 ring-1 ring-white/10 sm:h-12 lg:h-14"
+            width="2629"
+            height="886"
+            className="h-11 w-auto object-contain sm:h-12 lg:h-14"
           />
         </a>
 

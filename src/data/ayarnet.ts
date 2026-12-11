@@ -1,4 +1,6 @@
 import heroImage from "@/assets/Hero-img.png";
+import logoImage from "@/assets/ayarnet.png";
+import logoOnDarkImage from "@/assets/ayarnet-on-dark.png";
 import availableFallback from "@/assets/ayarnet-available.png.asset.json";
 import mapFallback from "@/assets/ayarnet-coverage-map.jpg.asset.json";
 import progressFallback from "@/assets/ayarnet-in-progress.png.asset.json";
@@ -7,7 +9,8 @@ import servicesFallback from "@/assets/ayarnet-network.jpg.asset.json";
 import heroFallback from "@/assets/ayarnet-office.jpg.asset.json";
 
 export const assets = {
-  logo: "https://web.archive.org/web/20260613131307im_/https://www.ayarnet.com/wp-content/uploads/2023/06/cloud-logo-update-last.jpg",
+  logo: logoImage,
+  logoOnDark: logoOnDarkImage,
   hero: heroImage,
   services: "https://web.archive.org/web/20260613131307im_/https://www.ayarnet.com/wp-content/uploads/2023/05/anynet-bg.jpg",
   map: "https://web.archive.org/web/20260613131307im_/https://www.ayarnet.com/wp-content/uploads/2023/06/Map-AyerNet.jpg",
@@ -17,6 +20,7 @@ export const assets = {
 
 export const fallbackAssets = {
   logo: logoFallback.url,
+  logoOnDark: logoOnDarkImage,
   hero: heroFallback.url,
   services: servicesFallback.url,
   map: mapFallback.url,

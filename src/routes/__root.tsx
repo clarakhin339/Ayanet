@@ -122,7 +122,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <script
           dangerouslySetInnerHTML={{
             __html:
-              'try{if(localStorage.getItem("ayarnet-theme")==="light"){document.documentElement.classList.add("light")}}catch(e){}',
+              'try{if(localStorage.getItem("ayarnet-theme")!=="dark"){document.documentElement.classList.add("light")}}catch(e){}',
           }}
         />
         <HeadContent />
