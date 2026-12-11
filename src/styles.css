@@ -93,14 +93,14 @@
     0 24px 70px -34px color-mix(in oklab, var(--brand-deep) 92%, black);
   --hero-overlay: linear-gradient(
     180deg,
-    color-mix(in oklab, var(--brand-deep) 45%, transparent) 0%,
-    color-mix(in oklab, var(--brand-deep) 72%, transparent) 55%,
-    color-mix(in oklab, var(--brand-deep) 95%, transparent) 100%
+    color-mix(in oklab, var(--brand-deep) 30%, transparent) 0%,
+    color-mix(in oklab, var(--brand-deep) 55%, transparent) 55%,
+    color-mix(in oklab, var(--brand-deep) 80%, transparent) 100%
   );
   --services-overlay: linear-gradient(
     100deg,
-    color-mix(in oklab, var(--brand-deep) 96%, transparent),
-    color-mix(in oklab, var(--brand-navy) 80%, transparent)
+    color-mix(in oklab, var(--brand-deep) 65%, transparent),
+    color-mix(in oklab, var(--brand-navy) 50%, transparent)
   );
 }
 
